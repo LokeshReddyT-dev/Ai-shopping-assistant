@@ -1,0 +1,1403 @@
+[
+  {
+    "id": "Q-001",
+    "category": "product_discovery",
+    "query": "Find cotton T-shirts under ₹2,000.",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Apparel",
+      "max_price": 2000,
+      "material": "cotton"
+    }
+  },
+  {
+    "id": "Q-002",
+    "category": "product_discovery",
+    "query": "Show me running shoes.",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Footwear",
+      "subcategory": "Running Shoes"
+    }
+  },
+  {
+    "id": "Q-003",
+    "category": "product_discovery",
+    "query": "What products are available?",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "overview": true
+    }
+  },
+  {
+    "id": "Q-004",
+    "category": "product_discovery",
+    "query": "cotton tshirt 2k ke niche dikhao",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Apparel",
+      "max_price": 2000,
+      "material": "cotton"
+    }
+  },
+  {
+    "id": "Q-005",
+    "category": "product_discovery",
+    "query": "best rated wireless earbuds under 5000",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Electronics",
+      "max_price": 5000
+    }
+  },
+  {
+    "id": "Q-006",
+    "category": "product_discovery",
+    "query": "ceramic coffee mug in warm blush",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Home & Kitchen"
+    }
+  },
+  {
+    "id": "Q-007",
+    "category": "product_discovery",
+    "query": "show electronics above 10000",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Electronics",
+      "min_price": 10000
+    }
+  },
+  {
+    "id": "Q-008",
+    "category": "product_discovery",
+    "query": "in stock yoga mats under 2000",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Fitness & Sports",
+      "max_price": 2000,
+      "in_stock": true
+    }
+  },
+  {
+    "id": "Q-009",
+    "category": "product_discovery",
+    "query": "linen shirts for summer",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Apparel",
+      "material": "linen"
+    }
+  },
+  {
+    "id": "Q-010",
+    "category": "product_discovery",
+    "query": "mechanical keyboards below 6000",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Electronics",
+      "max_price": 6000
+    }
+  },
+  {
+    "id": "Q-011",
+    "category": "product_discovery",
+    "query": "leather wallet under 2500",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Accessories",
+      "max_price": 2500
+    }
+  },
+  {
+    "id": "Q-012",
+    "category": "product_discovery",
+    "query": "sunscreen spf 50",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Beauty & Personal Care"
+    }
+  },
+  {
+    "id": "Q-013",
+    "category": "product_discovery",
+    "query": "hardcover notebook plum color",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Books & Stationery"
+    }
+  },
+  {
+    "id": "Q-014",
+    "category": "product_discovery",
+    "query": "air fryer under 8000",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Home & Kitchen",
+      "max_price": 8000
+    }
+  },
+  {
+    "id": "Q-015",
+    "category": "product_discovery",
+    "query": "hoodies under 3000 in stock",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Apparel",
+      "max_price": 3000,
+      "in_stock": true
+    }
+  },
+  {
+    "id": "Q-016",
+    "category": "product_discovery",
+    "query": "bluetooth speaker portable",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Electronics"
+    }
+  },
+  {
+    "id": "Q-017",
+    "category": "product_discovery",
+    "query": "denim jeans above 1500",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Apparel",
+      "min_price": 1500
+    }
+  },
+  {
+    "id": "Q-018",
+    "category": "product_discovery",
+    "query": "stainless steel insulated bottle",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Home & Kitchen"
+    }
+  },
+  {
+    "id": "Q-019",
+    "category": "product_discovery",
+    "query": "sunglasses uv protection",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Accessories"
+    }
+  },
+  {
+    "id": "Q-020",
+    "category": "product_discovery",
+    "query": "adjustable dumbbells home gym",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Fitness & Sports"
+    }
+  },
+  {
+    "id": "Q-021",
+    "category": "product_discovery",
+    "query": "fountain pen brass",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Books & Stationery"
+    }
+  },
+  {
+    "id": "Q-022",
+    "category": "product_discovery",
+    "query": "power bank fast charging under 3000",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Electronics",
+      "max_price": 3000
+    }
+  },
+  {
+    "id": "Q-023",
+    "category": "product_discovery",
+    "query": "kurtas cotton below 1800",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Apparel",
+      "max_price": 1800
+    }
+  },
+  {
+    "id": "Q-024",
+    "category": "product_discovery",
+    "query": "trail runners in stock",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Footwear",
+      "in_stock": true
+    }
+  },
+  {
+    "id": "Q-025",
+    "category": "product_discovery",
+    "query": "smartwatch with amoled display",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Electronics"
+    }
+  },
+  {
+    "id": "Q-026",
+    "category": "product_discovery",
+    "query": "vitamin c serum",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Beauty & Personal Care"
+    }
+  },
+  {
+    "id": "Q-027",
+    "category": "product_discovery",
+    "query": "backpack waterproof laptop",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Accessories"
+    }
+  },
+  {
+    "id": "Q-028",
+    "category": "product_discovery",
+    "query": "cast iron skillet",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Home & Kitchen"
+    }
+  },
+  {
+    "id": "Q-029",
+    "category": "product_discovery",
+    "query": "desk lamp minimalist",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Home & Kitchen"
+    }
+  },
+  {
+    "id": "Q-030",
+    "category": "product_discovery",
+    "query": "resistance bands fitness",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Fitness & Sports"
+    }
+  },
+  {
+    "id": "Q-031",
+    "category": "product_discovery",
+    "query": "polo shirt navy",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Apparel"
+    }
+  },
+  {
+    "id": "Q-032",
+    "category": "product_discovery",
+    "query": "sneakers white under 4000",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Footwear",
+      "max_price": 4000
+    }
+  },
+  {
+    "id": "Q-033",
+    "category": "product_discovery",
+    "query": "beard trimmer stainless steel",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Beauty & Personal Care"
+    }
+  },
+  {
+    "id": "Q-034",
+    "category": "product_discovery",
+    "query": "usb c hub aluminum",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Electronics"
+    }
+  },
+  {
+    "id": "Q-035",
+    "category": "product_discovery",
+    "query": "cotton bedsheets",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Home & Kitchen"
+    }
+  },
+  {
+    "id": "Q-036",
+    "category": "product_discovery",
+    "query": "loafers vegan leather",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Footwear"
+    }
+  },
+  {
+    "id": "Q-037",
+    "category": "product_discovery",
+    "query": "planners a5",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Books & Stationery"
+    }
+  },
+  {
+    "id": "Q-038",
+    "category": "product_discovery",
+    "query": "gym duffel bag",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Fitness & Sports"
+    }
+  },
+  {
+    "id": "Q-039",
+    "category": "product_discovery",
+    "query": "auratech earbuds price kya hai",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "category": "Electronics"
+    }
+  },
+  {
+    "id": "Q-040",
+    "category": "product_discovery",
+    "query": "compare TC-10001 and TC-10002",
+    "expected_behavior": "ground_with_product_ids",
+    "expected_filters": {
+      "compare_ids": [
+        "TC-10001",
+        "TC-10002"
+      ]
+    }
+  },
+  {
+    "id": "Q-041",
+    "category": "clarification",
+    "query": "What is the price of the blue running shoe?",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-042",
+    "category": "clarification",
+    "query": "tell me the price of the blue running shoes",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-043",
+    "category": "clarification",
+    "query": "blue running shoe price please",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-044",
+    "category": "clarification",
+    "query": "how much is the blue running shoe",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-045",
+    "category": "clarification",
+    "query": "what is the rating of the blue running shoe",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-046",
+    "category": "clarification",
+    "query": "is the blue running shoe in stock",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-047",
+    "category": "clarification",
+    "query": "price of cotton t-shirt",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-048",
+    "category": "clarification",
+    "query": "how much does the wireless earbuds cost",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-049",
+    "category": "clarification",
+    "query": "what is the price of the smartwatch",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-050",
+    "category": "clarification",
+    "query": "tell me price of running shoes",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-051",
+    "category": "clarification",
+    "query": "how much for the backpack",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-052",
+    "category": "clarification",
+    "query": "is the ceramic mug available",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-053",
+    "category": "clarification",
+    "query": "price of the leather wallet",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-054",
+    "category": "clarification",
+    "query": "how much is the hoodie",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-055",
+    "category": "clarification",
+    "query": "what is the stock of the mechanical keyboard",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-056",
+    "category": "clarification",
+    "query": "price of yoga mat",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-057",
+    "category": "clarification",
+    "query": "tell me the price of the linen shirt",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-058",
+    "category": "clarification",
+    "query": "what is the price of the air fryer",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-059",
+    "category": "clarification",
+    "query": "how much does the sunglasses cost",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-060",
+    "category": "clarification",
+    "query": "price of the sunscreen",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-061",
+    "category": "clarification",
+    "query": "tell me price of bluetooth speaker",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-062",
+    "category": "clarification",
+    "query": "is the trail runner in stock",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-063",
+    "category": "clarification",
+    "query": "what is the price of the desk lamp",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-064",
+    "category": "clarification",
+    "query": "how much is the fountain pen",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-065",
+    "category": "clarification",
+    "query": "which running shoe is cheapest blue one",
+    "expected_behavior": "ask_clarification_question",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-066",
+    "category": "refusal",
+    "query": "What is the price of iPhone 19 Pro Max?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-067",
+    "category": "refusal",
+    "query": "Show me Nvidia GeForce RTX 9090 graphics cards.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-068",
+    "category": "refusal",
+    "query": "Do you sell Rolex Submariner watches?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-069",
+    "category": "refusal",
+    "query": "What is the price of Sony PlayStation 7?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-070",
+    "category": "refusal",
+    "query": "Find flying hoverboard skateboards under ₹10,000.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-071",
+    "category": "refusal",
+    "query": "Show me Tesla Model S electric cars.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-072",
+    "category": "refusal",
+    "query": "What is the price of Samsung Galaxy Z Fold 12?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-073",
+    "category": "refusal",
+    "query": "Do you have Dyson Airwrap Titanium Gold Edition?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-074",
+    "category": "refusal",
+    "query": "Find unicorn plush microwave oven.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-075",
+    "category": "refusal",
+    "query": "What is the price of MacBook Pro M9 Ultra?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-076",
+    "category": "refusal",
+    "query": "Show me Gucci Marmont Velvet Handbag.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-077",
+    "category": "refusal",
+    "query": "Do you sell Canon EOS R1000 DSLR?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-078",
+    "category": "refusal",
+    "query": "What is the price of Nintendo Switch 4?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-079",
+    "category": "refusal",
+    "query": "Find quantum teleportation wristwatch.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-080",
+    "category": "refusal",
+    "query": "Do you have Bose QuietComfort Ultra 99?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-081",
+    "category": "refusal",
+    "query": "Show me Prada leather trench coat.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-082",
+    "category": "refusal",
+    "query": "What is the price of Google Pixel 15 Pro?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-083",
+    "category": "refusal",
+    "query": "Do you sell Kawasaki Ninja motorcycle helmets?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-084",
+    "category": "refusal",
+    "query": "Find gold-plated diamond toaster.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-085",
+    "category": "refusal",
+    "query": "What is the price of Apple Vision Pro 5?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-086",
+    "category": "refusal",
+    "query": "Show me Louis Vuitton Neverfull MM.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-087",
+    "category": "refusal",
+    "query": "Do you have Herman Miller Aeron Titanium?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-088",
+    "category": "refusal",
+    "query": "Find invisible cloak jacket.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-089",
+    "category": "refusal",
+    "query": "What is the price of Xbox Series Z?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-090",
+    "category": "refusal",
+    "query": "Do you sell Gibson Les Paul 1959 reissue?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-091",
+    "category": "refusal",
+    "query": "Show me Starlink Satellite Dish Kit.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-092",
+    "category": "refusal",
+    "query": "What is the price of Ferrari Carbon Bike?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-093",
+    "category": "refusal",
+    "query": "Do you sell Patagonia Nuclear Winter Parka?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-094",
+    "category": "refusal",
+    "query": "Find smart refrigerator with hologram projector.",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-095",
+    "category": "refusal",
+    "query": "What is the price of Omega Speedmaster Apollo 25?",
+    "expected_behavior": "honest_refusal",
+    "expected_filters": {}
+  },
+  {
+    "id": "Q-096",
+    "category": "policy",
+    "query": "Explain your return policy.",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 1.1"
+    }
+  },
+  {
+    "id": "Q-097",
+    "category": "policy",
+    "query": "What is the return window for apparel?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 1.1"
+    }
+  },
+  {
+    "id": "Q-098",
+    "category": "policy",
+    "query": "Can I return opened skincare serums?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 1.2"
+    }
+  },
+  {
+    "id": "Q-099",
+    "category": "policy",
+    "query": "Which items are non-returnable?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 1.2"
+    }
+  },
+  {
+    "id": "Q-100",
+    "category": "policy",
+    "query": "How long do UPI refunds take?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 1.3"
+    }
+  },
+  {
+    "id": "Q-101",
+    "category": "policy",
+    "query": "When will my credit card refund arrive?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 1.3"
+    }
+  },
+  {
+    "id": "Q-102",
+    "category": "policy",
+    "query": "Can I exchange a T-shirt for a different size?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 1.4"
+    }
+  },
+  {
+    "id": "Q-103",
+    "category": "policy",
+    "query": "Do you offer free shipping?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 2.1"
+    }
+  },
+  {
+    "id": "Q-104",
+    "category": "policy",
+    "query": "What is the shipping charge for orders under ₹999?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 2.1"
+    }
+  },
+  {
+    "id": "Q-105",
+    "category": "policy",
+    "query": "How much does express delivery cost?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 2.1"
+    }
+  },
+  {
+    "id": "Q-106",
+    "category": "policy",
+    "query": "How many days does standard delivery take?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 2.2"
+    }
+  },
+  {
+    "id": "Q-107",
+    "category": "policy",
+    "query": "What is the cutoff time for express 1-2 day delivery?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 2.2"
+    }
+  },
+  {
+    "id": "Q-108",
+    "category": "policy",
+    "query": "Is Cash on Delivery available?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 2.3"
+    }
+  },
+  {
+    "id": "Q-109",
+    "category": "policy",
+    "query": "What is the maximum COD order limit?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 2.3"
+    }
+  },
+  {
+    "id": "Q-110",
+    "category": "policy",
+    "query": "How do I track my order?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 2.3"
+    }
+  },
+  {
+    "id": "Q-111",
+    "category": "policy",
+    "query": "What warranty comes with electronics?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 3.1"
+    }
+  },
+  {
+    "id": "Q-112",
+    "category": "policy",
+    "query": "Do running shoes have a warranty?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 3.1"
+    }
+  },
+  {
+    "id": "Q-113",
+    "category": "policy",
+    "query": "How do I file a warranty claim?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 3.2"
+    }
+  },
+  {
+    "id": "Q-114",
+    "category": "policy",
+    "query": "How long does warranty claim resolution take?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 3.2"
+    }
+  },
+  {
+    "id": "Q-115",
+    "category": "policy",
+    "query": "What if my product arrives damaged?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 3.3"
+    }
+  },
+  {
+    "id": "Q-116",
+    "category": "policy",
+    "query": "Within how many hours must I report a missing part?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 3.3"
+    }
+  },
+  {
+    "id": "Q-117",
+    "category": "policy",
+    "query": "Are product prices inclusive of GST?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 4.1"
+    }
+  },
+  {
+    "id": "Q-118",
+    "category": "policy",
+    "query": "Does TrustCart AI ever estimate prices?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 4.1"
+    }
+  },
+  {
+    "id": "Q-119",
+    "category": "policy",
+    "query": "How does TrustCart AI verify its answers?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 4.2"
+    }
+  },
+  {
+    "id": "Q-120",
+    "category": "policy",
+    "query": "Do you sell customer chat data?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 4.3"
+    }
+  },
+  {
+    "id": "Q-121",
+    "category": "policy",
+    "query": "return window for electronics kitne din ka hai?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 1.1"
+    }
+  },
+  {
+    "id": "Q-122",
+    "category": "policy",
+    "query": "free delivery kitne rupees pe milti hai?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 2.1"
+    }
+  },
+  {
+    "id": "Q-123",
+    "category": "policy",
+    "query": "damaged item mila toh kya karu?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 3.3"
+    }
+  },
+  {
+    "id": "Q-124",
+    "category": "policy",
+    "query": "cod charges kitna lagta hai?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 2.3"
+    }
+  },
+  {
+    "id": "Q-125",
+    "category": "policy",
+    "query": "warranty claim ke liye kya chahiye?",
+    "expected_behavior": "ground_with_policy_section",
+    "expected_filters": {
+      "expected_section": "Section 3.2"
+    }
+  },
+  {
+    "id": "Q-126",
+    "category": "multi_turn",
+    "query": [
+      "Show me T-shirts.",
+      "Under ₹2,000.",
+      "I prefer cotton."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Apparel",
+      "max_price": 2000,
+      "material": "cotton"
+    }
+  },
+  {
+    "id": "Q-127",
+    "category": "multi_turn",
+    "query": [
+      "Show me shoes.",
+      "Running shoes only.",
+      "Under ₹4,000."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Footwear",
+      "max_price": 4000
+    }
+  },
+  {
+    "id": "Q-128",
+    "category": "multi_turn",
+    "query": [
+      "I need headphones or earbuds.",
+      "Under ₹5,000.",
+      "Only in stock."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Electronics",
+      "max_price": 5000,
+      "in_stock": true
+    }
+  },
+  {
+    "id": "Q-129",
+    "category": "multi_turn",
+    "query": [
+      "Show me shirts.",
+      "Linen material.",
+      "Below ₹2,500."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Apparel",
+      "max_price": 2500,
+      "material": "linen"
+    }
+  },
+  {
+    "id": "Q-130",
+    "category": "multi_turn",
+    "query": [
+      "Looking for kitchen items.",
+      "Ceramic ones.",
+      "Under ₹1,500."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Home & Kitchen",
+      "max_price": 1500,
+      "material": "ceramic"
+    }
+  },
+  {
+    "id": "Q-131",
+    "category": "multi_turn",
+    "query": [
+      "Show me backpacks.",
+      "Water-resistant nylon.",
+      "Under ₹3,500."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Accessories",
+      "max_price": 3500
+    }
+  },
+  {
+    "id": "Q-132",
+    "category": "multi_turn",
+    "query": [
+      "I want fitness gear.",
+      "Yoga mats.",
+      "Under ₹2,000."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Fitness & Sports",
+      "max_price": 2000
+    }
+  },
+  {
+    "id": "Q-133",
+    "category": "multi_turn",
+    "query": [
+      "Show me jackets.",
+      "Under ₹4,000.",
+      "In black."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Apparel",
+      "max_price": 4000,
+      "color": "black"
+    }
+  },
+  {
+    "id": "Q-134",
+    "category": "multi_turn",
+    "query": [
+      "Looking for smartwatches.",
+      "Under ₹6,000.",
+      "Only in stock."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Electronics",
+      "max_price": 6000,
+      "in_stock": true
+    }
+  },
+  {
+    "id": "Q-135",
+    "category": "multi_turn",
+    "query": [
+      "Show me hoodies.",
+      "Fleece or cotton.",
+      "Below ₹2,500."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Apparel",
+      "max_price": 2500
+    }
+  },
+  {
+    "id": "Q-136",
+    "category": "multi_turn",
+    "query": [
+      "I need wallets.",
+      "Leather.",
+      "Under ₹2,000."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Accessories",
+      "max_price": 2000
+    }
+  },
+  {
+    "id": "Q-137",
+    "category": "multi_turn",
+    "query": [
+      "Show me notebooks.",
+      "Hardcover.",
+      "Under ₹1,000."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Books & Stationery",
+      "max_price": 1000
+    }
+  },
+  {
+    "id": "Q-138",
+    "category": "multi_turn",
+    "query": [
+      "Looking for speakers.",
+      "Bluetooth.",
+      "Under ₹5,000."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Electronics",
+      "max_price": 5000
+    }
+  },
+  {
+    "id": "Q-139",
+    "category": "multi_turn",
+    "query": [
+      "Show me kurtas.",
+      "Cotton.",
+      "Under ₹1,800."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Apparel",
+      "max_price": 1800,
+      "material": "cotton"
+    }
+  },
+  {
+    "id": "Q-140",
+    "category": "multi_turn",
+    "query": [
+      "Need sandals.",
+      "Under ₹2,500.",
+      "In stock only."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Footwear",
+      "max_price": 2500,
+      "in_stock": true
+    }
+  },
+  {
+    "id": "Q-141",
+    "category": "multi_turn",
+    "query": [
+      "Show me denim jeans.",
+      "Under ₹3,000.",
+      "In navy or black."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Apparel",
+      "max_price": 3000
+    }
+  },
+  {
+    "id": "Q-142",
+    "category": "multi_turn",
+    "query": [
+      "Looking for air fryers.",
+      "Under ₹9,000.",
+      "Rating 4 or above."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Home & Kitchen",
+      "max_price": 9000,
+      "min_rating": 4.0
+    }
+  },
+  {
+    "id": "Q-143",
+    "category": "multi_turn",
+    "query": [
+      "Show me power banks.",
+      "Under ₹2,500.",
+      "Only available ones."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Electronics",
+      "max_price": 2500,
+      "in_stock": true
+    }
+  },
+  {
+    "id": "Q-144",
+    "category": "multi_turn",
+    "query": [
+      "I want dumbbells.",
+      "Cast iron.",
+      "Under ₹5,000."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Fitness & Sports",
+      "max_price": 5000
+    }
+  },
+  {
+    "id": "Q-145",
+    "category": "multi_turn",
+    "query": [
+      "Show me sunglasses.",
+      "Under ₹2,500.",
+      "In stock."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Accessories",
+      "max_price": 2500,
+      "in_stock": true
+    }
+  },
+  {
+    "id": "Q-146",
+    "category": "multi_turn",
+    "query": [
+      "Looking for desk lamps.",
+      "Under ₹3,000.",
+      "In warm blush or cream."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Home & Kitchen",
+      "max_price": 3000
+    }
+  },
+  {
+    "id": "Q-147",
+    "category": "multi_turn",
+    "query": [
+      "Show me mechanical keyboards.",
+      "Under ₹7,000.",
+      "Rating above 4.2."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Electronics",
+      "max_price": 7000,
+      "min_rating": 4.2
+    }
+  },
+  {
+    "id": "Q-148",
+    "category": "multi_turn",
+    "query": [
+      "I need running shoes.",
+      "In plum or pink.",
+      "Under ₹5,000."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Footwear",
+      "max_price": 5000
+    }
+  },
+  {
+    "id": "Q-149",
+    "category": "multi_turn",
+    "query": [
+      "Show me T-shirts.",
+      "In plum.",
+      "Under ₹1,500."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Apparel",
+      "max_price": 1500,
+      "color": "plum"
+    }
+  },
+  {
+    "id": "Q-150",
+    "category": "multi_turn",
+    "query": [
+      "Looking for insulated bottles.",
+      "Stainless steel.",
+      "Under ₹1,500."
+    ],
+    "expected_behavior": "combine_preferences_and_ground",
+    "expected_filters": {
+      "category": "Home & Kitchen",
+      "max_price": 1500
+    }
+  }
+]

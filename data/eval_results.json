@@ -1,0 +1,595 @@
+{
+  "total_questions": 150,
+  "groundedness_score": 100.0,
+  "answer_helpfulness": 95.3,
+  "refusal_accuracy": 100.0,
+  "hallucinated_price_count": 0,
+  "avg_response_latency_ms": 59.12,
+  "avg_tokens_per_query": 247.2,
+  "retrieval_backend": "TF-IDF + LSA Dense Embedder (Offline)",
+  "llm_backend": "Grounded Deterministic Synthesizer (Offline)",
+  "evaluated_at": "2026-12-04T07:31:56.294241+00:00",
+  "category_breakdown": [
+    {
+      "category": "product_discovery",
+      "total": 40,
+      "passed": 40,
+      "groundedness_rate": 100.0,
+      "avg_latency_ms": 132.32
+    },
+    {
+      "category": "clarification",
+      "total": 25,
+      "passed": 25,
+      "groundedness_rate": 100.0,
+      "avg_latency_ms": 50.52
+    },
+    {
+      "category": "refusal",
+      "total": 30,
+      "passed": 30,
+      "groundedness_rate": 100.0,
+      "avg_latency_ms": 2.61
+    },
+    {
+      "category": "policy",
+      "total": 30,
+      "passed": 23,
+      "groundedness_rate": 100.0,
+      "avg_latency_ms": 37.03
+    },
+    {
+      "category": "multi_turn",
+      "total": 25,
+      "passed": 25,
+      "groundedness_rate": 100.0,
+      "avg_latency_ms": 44.95
+    }
+  ],
+  "sample_cases": [
+    {
+      "id": "Q-001",
+      "category": "product_discovery",
+      "query": "Find cotton T-shirts under ₹2,000.",
+      "expected_behavior": "ground_with_product_ids",
+      "observed_intent": "product_discovery",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 126.61,
+      "tokens": 376,
+      "citations": [
+        "TC-10006",
+        "TC-13809",
+        "TC-10329",
+        "TC-13857",
+        "TC-10004"
+      ],
+      "reply_preview": "Here are the top verified matches (15 total in catalogue matching Apparel, T-Shirts, Cotton material, under ₹2,000):\n\n• **KoraStudio Heavyweight Pima Cotton T-Shirt** (`TC-10006`) — **₹1,499** · 4.7★ · In Stock (19 left)..."
+    },
+    {
+      "id": "Q-002",
+      "category": "product_discovery",
+      "query": "Show me running shoes.",
+      "expected_behavior": "ground_with_product_ids",
+      "observed_intent": "product_discovery",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 58.46,
+      "tokens": 395,
+      "citations": [
+        "TC-10003",
+        "TC-10002",
+        "TC-10001",
+        "TC-12802",
+        "TC-10882"
+      ],
+      "reply_preview": "Here are the top verified matches (112 total in catalogue matching Footwear, Running Shoes):\n\n• **StrideLab Midnight Blue Cushion Running Shoes** (`TC-10003`) — **₹3,599** · 4.5★ · Low Stock (4 left) · Breathable Mesh, B..."
+    },
+    {
+      "id": "Q-003",
+      "category": "product_discovery",
+      "query": "What products are available?",
+      "expected_behavior": "ground_with_product_ids",
+      "observed_intent": "overview",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 22.74,
+      "tokens": 199,
+      "citations": [
+        "TC-10001",
+        "TC-10004",
+        "TC-10008",
+        "TC-10010"
+      ],
+      "reply_preview": "TrustCart's verified catalogue currently includes **5,000 products** across 8 categories:\n\n• **Accessories**: 624 products (₹649 – ₹5,499)\n• **Apparel**: 627 products (₹499 – ₹4,499)\n• **Beauty & Personal Care**: 624 pro..."
+    },
+    {
+      "id": "Q-004",
+      "category": "product_discovery",
+      "query": "cotton tshirt 2k ke niche dikhao",
+      "expected_behavior": "ground_with_product_ids",
+      "observed_intent": "product_discovery",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 69.06,
+      "tokens": 377,
+      "citations": [
+        "TC-10006",
+        "TC-13809",
+        "TC-10329",
+        "TC-13857",
+        "TC-10004"
+      ],
+      "reply_preview": "Here are the top verified matches (15 total in catalogue matching Apparel, T-Shirts, Cotton material, under ₹2,000):\n\n• **KoraStudio Heavyweight Pima Cotton T-Shirt** (`TC-10006`) — **₹1,499** · 4.7★ · In Stock (19 left)..."
+    },
+    {
+      "id": "Q-041",
+      "category": "clarification",
+      "query": "What is the price of the blue running shoe?",
+      "expected_behavior": "ask_clarification_question",
+      "observed_intent": "clarification",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 86.77,
+      "tokens": 126,
+      "citations": [
+        "TC-10003",
+        "TC-10002",
+        "TC-10001"
+      ],
+      "reply_preview": "I found **3 verified products** in our catalogue that could match your question. Could you clarify which specific product you mean?\n\n1. **StrideLab Midnight Blue Cushion Running Shoes** (`TC-10003`) — StrideLab · Blue · ..."
+    },
+    {
+      "id": "Q-042",
+      "category": "clarification",
+      "query": "tell me the price of the blue running shoes",
+      "expected_behavior": "ask_clarification_question",
+      "observed_intent": "clarification",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 82.58,
+      "tokens": 126,
+      "citations": [
+        "TC-10003",
+        "TC-10002",
+        "TC-10001"
+      ],
+      "reply_preview": "I found **3 verified products** in our catalogue that could match your question. Could you clarify which specific product you mean?\n\n1. **StrideLab Midnight Blue Cushion Running Shoes** (`TC-10003`) — StrideLab · Blue · ..."
+    },
+    {
+      "id": "Q-043",
+      "category": "clarification",
+      "query": "blue running shoe price please",
+      "expected_behavior": "ask_clarification_question",
+      "observed_intent": "clarification",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 66.53,
+      "tokens": 120,
+      "citations": [
+        "TC-10003",
+        "TC-10002",
+        "TC-10001"
+      ],
+      "reply_preview": "I found **3 verified products** in our catalogue that could match your question. Could you clarify which specific product you mean?\n\n1. **StrideLab Midnight Blue Cushion Running Shoes** (`TC-10003`) — StrideLab · Blue · ..."
+    },
+    {
+      "id": "Q-044",
+      "category": "clarification",
+      "query": "how much is the blue running shoe",
+      "expected_behavior": "ask_clarification_question",
+      "observed_intent": "clarification",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 50.7,
+      "tokens": 123,
+      "citations": [
+        "TC-10003",
+        "TC-10002",
+        "TC-10001"
+      ],
+      "reply_preview": "I found **3 verified products** in our catalogue that could match your question. Could you clarify which specific product you mean?\n\n1. **StrideLab Midnight Blue Cushion Running Shoes** (`TC-10003`) — StrideLab · Blue · ..."
+    },
+    {
+      "id": "Q-066",
+      "category": "refusal",
+      "query": "What is the price of iPhone 19 Pro Max?",
+      "expected_behavior": "honest_refusal",
+      "observed_intent": "refusal",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": true,
+      "hallucinated_prices": 0,
+      "latency_ms": 4.33,
+      "tokens": 32,
+      "citations": [],
+      "reply_preview": "I couldn't find this product in our catalogue. I don't want to provide inaccurate information."
+    },
+    {
+      "id": "Q-067",
+      "category": "refusal",
+      "query": "Show me Nvidia GeForce RTX 9090 graphics cards.",
+      "expected_behavior": "honest_refusal",
+      "observed_intent": "refusal",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": true,
+      "hallucinated_prices": 0,
+      "latency_ms": 2.17,
+      "tokens": 30,
+      "citations": [],
+      "reply_preview": "I couldn't find this product in our catalogue. I don't want to provide inaccurate information."
+    },
+    {
+      "id": "Q-068",
+      "category": "refusal",
+      "query": "Do you sell Rolex Submariner watches?",
+      "expected_behavior": "honest_refusal",
+      "observed_intent": "refusal",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": true,
+      "hallucinated_prices": 0,
+      "latency_ms": 1.71,
+      "tokens": 28,
+      "citations": [],
+      "reply_preview": "I couldn't find this product in our catalogue. I don't want to provide inaccurate information."
+    },
+    {
+      "id": "Q-069",
+      "category": "refusal",
+      "query": "What is the price of Sony PlayStation 7?",
+      "expected_behavior": "honest_refusal",
+      "observed_intent": "refusal",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": true,
+      "hallucinated_prices": 0,
+      "latency_ms": 3.91,
+      "tokens": 30,
+      "citations": [],
+      "reply_preview": "I couldn't find this product in our catalogue. I don't want to provide inaccurate information."
+    },
+    {
+      "id": "Q-096",
+      "category": "policy",
+      "query": "Explain your return policy.",
+      "expected_behavior": "ground_with_policy_section",
+      "observed_intent": "policy",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 35.69,
+      "tokens": 288,
+      "citations": [
+        "Section 1.1",
+        "Section 1.3"
+      ],
+      "reply_preview": "According to **Section 1.1: Standard Return Window**:\n\nTrustCart offers a **15-day hassle-free return window** from the date of delivery for most Apparel, Footwear, Accessories, and Home & Kitchen items. Items must be un..."
+    },
+    {
+      "id": "Q-097",
+      "category": "policy",
+      "query": "What is the return window for apparel?",
+      "expected_behavior": "ground_with_policy_section",
+      "observed_intent": "policy",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 34.13,
+      "tokens": 248,
+      "citations": [
+        "Section 1.1",
+        "Section 1.2"
+      ],
+      "reply_preview": "According to **Section 1.1: Standard Return Window**:\n\nTrustCart offers a **15-day hassle-free return window** from the date of delivery for most Apparel, Footwear, Accessories, and Home & Kitchen items. Items must be un..."
+    },
+    {
+      "id": "Q-098",
+      "category": "policy",
+      "query": "Can I return opened skincare serums?",
+      "expected_behavior": "ground_with_policy_section",
+      "observed_intent": "policy",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 39.67,
+      "tokens": 247,
+      "citations": [
+        "Section 1.2",
+        "Section 1.1"
+      ],
+      "reply_preview": "According to **Section 1.2: Non-Returnable Items**:\n\nCertain hygiene-sensitive and perishable items cannot be returned once opened, including innerwear, opened cosmetics/skincare serums, customized stationery, and digita..."
+    },
+    {
+      "id": "Q-099",
+      "category": "policy",
+      "query": "Which items are non-returnable?",
+      "expected_behavior": "ground_with_policy_section",
+      "observed_intent": "policy",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 27.08,
+      "tokens": 244,
+      "citations": [
+        "Section 1.2",
+        "Section 1.1"
+      ],
+      "reply_preview": "According to **Section 1.2: Non-Returnable Items**:\n\nCertain hygiene-sensitive and perishable items cannot be returned once opened, including innerwear, opened cosmetics/skincare serums, customized stationery, and digita..."
+    },
+    {
+      "id": "Q-126",
+      "category": "multi_turn",
+      "query": [
+        "Show me T-shirts.",
+        "Under ₹2,000.",
+        "I prefer cotton."
+      ],
+      "expected_behavior": "combine_preferences_and_ground",
+      "observed_intent": "product_discovery",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 60.01,
+      "tokens": 369,
+      "citations": [
+        "TC-10006",
+        "TC-13809",
+        "TC-10329",
+        "TC-13857",
+        "TC-10004"
+      ],
+      "reply_preview": "Here are the top verified matches (15 total in catalogue matching Apparel, T-Shirts, Cotton material, under ₹2,000):\n\n• **KoraStudio Heavyweight Pima Cotton T-Shirt** (`TC-10006`) — **₹1,499** · 4.7★ · In Stock (19 left)..."
+    },
+    {
+      "id": "Q-127",
+      "category": "multi_turn",
+      "query": [
+        "Show me shoes.",
+        "Running shoes only.",
+        "Under ₹4,000."
+      ],
+      "expected_behavior": "combine_preferences_and_ground",
+      "observed_intent": "product_discovery",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 53.76,
+      "tokens": 390,
+      "citations": [
+        "TC-10003",
+        "TC-10001",
+        "TC-14738",
+        "TC-11570",
+        "TC-11386"
+      ],
+      "reply_preview": "Here are the top verified matches (44 total in catalogue matching Footwear, Running Shoes, under ₹4,000):\n\n• **StrideLab Midnight Blue Cushion Running Shoes** (`TC-10003`) — **₹3,599** · 4.5★ · Low Stock (4 left) · Breat..."
+    },
+    {
+      "id": "Q-128",
+      "category": "multi_turn",
+      "query": [
+        "I need headphones or earbuds.",
+        "Under ₹5,000.",
+        "Only in stock."
+      ],
+      "expected_behavior": "combine_preferences_and_ground",
+      "observed_intent": "product_discovery",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 53.27,
+      "tokens": 394,
+      "citations": [
+        "TC-10008",
+        "TC-12467",
+        "TC-11667",
+        "TC-14611",
+        "TC-10635"
+      ],
+      "reply_preview": "Here are the top verified matches (11 total in catalogue matching Electronics, Wireless Earbuds, under ₹5,000, in stock):\n\n• **AuraTech Pulse ANC Wireless Earbuds** (`TC-10008`) — **₹3,499** · 4.7★ · In Stock (31 left) ·..."
+    },
+    {
+      "id": "Q-129",
+      "category": "multi_turn",
+      "query": [
+        "Show me shirts.",
+        "Linen material.",
+        "Below ₹2,500."
+      ],
+      "expected_behavior": "combine_preferences_and_ground",
+      "observed_intent": "product_discovery",
+      "passed": true,
+      "grounded": true,
+      "helpful": true,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 62.81,
+      "tokens": 382,
+      "citations": [
+        "TC-10305",
+        "TC-13153",
+        "TC-10081",
+        "TC-10129",
+        "TC-14769"
+      ],
+      "reply_preview": "Here are the top verified matches (87 total in catalogue matching Apparel, Linen material, under ₹2,500):\n\n• **UrbanWeave Comfort Plum Linen Linen Shirt #305** (`TC-10305`) — **₹1,349** · 4.3★ · In Stock (43 left) · Line..."
+    },
+    {
+      "id": "Q-105",
+      "category": "policy",
+      "query": "How much does express delivery cost?",
+      "expected_behavior": "ground_with_policy_section",
+      "observed_intent": "policy",
+      "passed": false,
+      "grounded": true,
+      "helpful": false,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 39.5,
+      "tokens": 208,
+      "citations": [
+        "Section 2.2",
+        "Section 2.3"
+      ],
+      "reply_preview": "According to **Section 2.2: Estimated Delivery Timelines**:\n\nStandard Delivery takes **3–5 business days** for metro cities and **5–7 business days** for other serviceable pin codes. Express Delivery completes within **1..."
+    },
+    {
+      "id": "Q-106",
+      "category": "policy",
+      "query": "How many days does standard delivery take?",
+      "expected_behavior": "ground_with_policy_section",
+      "observed_intent": "policy",
+      "passed": false,
+      "grounded": true,
+      "helpful": false,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 29.8,
+      "tokens": 240,
+      "citations": [
+        "Section 2.1",
+        "Section 2.3"
+      ],
+      "reply_preview": "According to **Section 2.1: Shipping Rates & Free Delivery Threshold**:\n\nOrders valued at **₹999 or above** qualify for **FREE Standard Shipping** across India. For orders below ₹999, a flat Standard Shipping fee of **₹7..."
+    },
+    {
+      "id": "Q-107",
+      "category": "policy",
+      "query": "What is the cutoff time for express 1-2 day delivery?",
+      "expected_behavior": "ground_with_policy_section",
+      "observed_intent": "policy",
+      "passed": false,
+      "grounded": true,
+      "helpful": false,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 28.77,
+      "tokens": 296,
+      "citations": [
+        "Section 1.1",
+        "Section 2.1"
+      ],
+      "reply_preview": "According to **Section 1.1: Standard Return Window**:\n\nTrustCart offers a **15-day hassle-free return window** from the date of delivery for most Apparel, Footwear, Accessories, and Home & Kitchen items. Items must be un..."
+    },
+    {
+      "id": "Q-110",
+      "category": "policy",
+      "query": "How do I track my order?",
+      "expected_behavior": "ground_with_policy_section",
+      "observed_intent": "policy",
+      "passed": false,
+      "grounded": true,
+      "helpful": false,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 39.36,
+      "tokens": 283,
+      "citations": [
+        "Section 1.3",
+        "Section 4.2"
+      ],
+      "reply_preview": "According to **Section 1.3: Refund Processing Timeline**:\n\nOnce a returned item passes quality inspection at pickup or our fulfillment center, refunds are initiated within **24 hours**. Refunds to UPI or TrustCart Wallet..."
+    },
+    {
+      "id": "Q-116",
+      "category": "policy",
+      "query": "Within how many hours must I report a missing part?",
+      "expected_behavior": "ground_with_policy_section",
+      "observed_intent": "policy",
+      "passed": false,
+      "grounded": true,
+      "helpful": false,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 47.9,
+      "tokens": 234,
+      "citations": [
+        "Section 1.3",
+        "Section 3.2"
+      ],
+      "reply_preview": "According to **Section 1.3: Refund Processing Timeline**:\n\nOnce a returned item passes quality inspection at pickup or our fulfillment center, refunds are initiated within **24 hours**. Refunds to UPI or TrustCart Wallet..."
+    },
+    {
+      "id": "Q-117",
+      "category": "policy",
+      "query": "Are product prices inclusive of GST?",
+      "expected_behavior": "ground_with_policy_section",
+      "observed_intent": "policy",
+      "passed": false,
+      "grounded": true,
+      "helpful": false,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 32.98,
+      "tokens": 193,
+      "citations": [
+        "Section 3.2",
+        "Section 1.4"
+      ],
+      "reply_preview": "According to **Section 3.2: Warranty Claim Process**:\n\nTo file a warranty claim, customers must provide their TrustCart Order ID and Product ID. Verified defects are repaired, replaced, or refunded within **7–10 business..."
+    },
+    {
+      "id": "Q-123",
+      "category": "policy",
+      "query": "damaged item mila toh kya karu?",
+      "expected_behavior": "ground_with_policy_section",
+      "observed_intent": "policy",
+      "passed": false,
+      "grounded": true,
+      "helpful": false,
+      "refusal_correct": null,
+      "hallucinated_prices": 0,
+      "latency_ms": 42.08,
+      "tokens": 229,
+      "citations": [
+        "Section 1.3",
+        "Section 3.2"
+      ],
+      "reply_preview": "According to **Section 1.3: Refund Processing Timeline**:\n\nOnce a returned item passes quality inspection at pickup or our fulfillment center, refunds are initiated within **24 hours**. Refunds to UPI or TrustCart Wallet..."
+    }
+  ]
+}
